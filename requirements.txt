@@ -1,0 +1,32 @@
+# --- Core Deep Learning Framework ---
+torch>=2.0.0
+torch-vision
+torch-audio
+
+# --- Graph Neural Networks (PyG) ---
+# Note: These versions are compatible with torch 2.0+
+torch-geometric>=2.3.0
+torch-scatter
+torch-sparse
+torch-cluster
+torch-spline-conv
+
+# --- Data Science & Matrix Operations ---
+numpy>=1.23.5
+pandas>=1.5.3
+scipy>=1.10.1
+scikit-learn>=1.2.2
+
+# --- Statistical Analysis & Robust Estimation ---
+statsmodels>=0.14.0
+patsy>=0.5.3
+
+# --- Information Theory & Visualization ---
+matplotlib>=3.7.1
+seaborn>=0.12.2
+networkx>=3.1
+
+# --- Interactive Environment ---
+ipython>=8.12.0
+notebook>=6.5.4
+tqdm>=4.65.0
